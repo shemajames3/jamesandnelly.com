@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQs — Nelly Ineza and James Shema's Wedding Website</title>
+<meta name="description" content="Nelly Ineza and James Shema's wedding website — our story, photos, travel, FAQs and registry.">
+<meta property="og:title" content="Nelly Ineza and James Shema's Wedding Website">
+<meta property="og:image" content="hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@0;1&family=Playfair+Display&display=swap" rel="stylesheet">
+<style>
+  :root{--bronze:#965e29;--ink:#111;--paper:#ece9e2}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;color:var(--ink);font-family:'EB Garamond',Garamond,Georgia,serif;font-size:20px;line-height:1.5;text-align:center;background-color:var(--paper);background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1px),radial-gradient(rgba(255,255,255,.5) 1px,transparent 1px);background-size:4px 4px,5px 5px;background-position:0 0,2px 3px}
+  .announce{background:var(--bronze);color:#fff;font-family:Helvetica,Arial,sans-serif;font-size:15px;padding:14px 20px}
+  .burger{position:absolute;top:74px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;cursor:pointer;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+  .burger span{display:block;width:20px;height:2px;background:#222}
+  .drawer{position:fixed;inset:0;z-index:40;visibility:hidden}
+  .drawer .scrim{position:absolute;inset:0;background:rgba(0,0,0,.55);opacity:0;transition:.25s}
+  .drawer nav{position:absolute;top:0;right:0;height:100%;width:min(72vw,340px);background:#fff;text-align:left;padding:28px 30px;transform:translateX(100%);transition:.25s;font-family:Helvetica,Arial,sans-serif}
+  .drawer.open{visibility:visible}.drawer.open .scrim{opacity:1}.drawer.open nav{transform:none}
+  .drawer .close{position:absolute;top:14px;right:18px;border:0;background:none;font-size:26px;cursor:pointer}
+  .drawer .who{font-weight:700;font-size:15px;line-height:1.7;margin:10px 0 34px}
+  .drawer nav a{display:block;color:var(--ink);text-decoration:none;font-size:16px;padding:13px 0}
+  .drawer nav a:hover{color:var(--bronze)}
+  .hero{position:relative}
+  .hero img{width:100%;height:min(92vh,760px);object-fit:cover;object-position:center 30%;display:block;filter:grayscale(100%)}
+  .chev{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);color:#fff;font-size:34px;line-height:1;text-decoration:none;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+  .names{padding:56px 20px 10px}
+  h1{font-family:'Playfair Display',Didot,'Bodoni MT',serif;font-weight:400;color:var(--bronze);text-transform:uppercase;letter-spacing:.07em;font-size:clamp(42px,8vw,72px);line-height:1.15;margin:0}
+  h1 .amp{display:block;color:var(--ink);font-size:.45em;letter-spacing:0;margin:.15em 0}
+  .hashtag{font-size:21px;margin:26px 0 8px}
+  .date{font-family:'Playfair Display',Didot,serif;color:var(--bronze);text-transform:uppercase;letter-spacing:.08em;font-size:clamp(26px,4.5vw,34px);margin:0}
+  .city{font-size:21px;margin:8px 0 0}
+  main{max-width:820px;margin:0 auto;padding:20px 26px 40px}
+  section{padding:64px 0 10px}
+  h2{font-family:'Playfair Display',Didot,'Bodoni MT',serif;font-weight:400;color:var(--bronze);text-transform:uppercase;letter-spacing:.07em;font-size:clamp(30px,5.5vw,40px);line-height:1.25;margin:0 0 44px}
+  h2.page{font-size:clamp(44px,9vw,64px)}
+  h3{font-family:'Playfair Display',Didot,serif;font-weight:400;color:var(--bronze);text-transform:uppercase;letter-spacing:.06em;font-size:clamp(26px,5vw,36px);line-height:1.3;margin:64px 0 22px}
+  p{margin:0 0 30px;overflow-wrap:break-word}
+  a{color:var(--bronze)}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .gallery img{width:100%;height:100%;object-fit:cover;border-radius:28px;display:block}
+  @media(max-width:640px){.gallery{grid-template-columns:1fr}.hero img{height:400px}}
+  .hotel{margin:0 0 110px}
+  .hotel .icon{font-size:52px;line-height:1}
+  .hotel .kind{font-size:24px;margin:14px 0 4px}
+  .hotel h3{margin:0 0 14px}
+  .hotel address{font-style:italic;margin-bottom:28px}
+  .btn{display:inline-block;background:#0a0a0a;color:#fff;text-decoration:none;padding:13px 0;width:230px;border-radius:6px;font-size:19px}
+  footer{padding:110px 20px 70px;color:var(--bronze);font-style:italic}
+</style>
+</head>
+<style>.burger.plain{background:transparent;top:18px}.burger.plain span{background:#111}</style>
+<body>
+<button class="burger plain" aria-label="Open menu" onclick="document.querySelector('.drawer').classList.add('open')"><span></span><span></span><span></span></button>
+<div class="drawer">
+  <div class="scrim" onclick="document.querySelector('.drawer').classList.remove('open')"></div>
+  <nav>
+    <button class="close" aria-label="Close menu" onclick="document.querySelector('.drawer').classList.remove('open')">&times;</button>
+    <div class="who">Nelly &amp; James<br>August 15, 2026<br>Winnipeg, MB</div>
+    <a href="index.html">Home</a>
+    <a href="captures.html">Where It All Began/Captures</a>
+    <a href="travel.html">Travel</a>
+    <a href="faqs.html">FAQs</a>
+    <a href="registry.html">Registry</a>
+    <a href="wedding-party.html">Wedding Party</a>
+    <a href="things-to-do.html">Things To Do</a>
+  </nav>
+</div>
+<main><section id="faqs">
+  <h2 class="page">FAQs</h2>
+  <h3>When is the wedding?</h3>
+  <p>Our wedding will take place on August 15, 2026. We can’t wait to celebrate with you!</p>
+  <h3>When should I RSVP by?</h3>
+  <p>Please kindly RSVP by May 15, 2026, to help us finalize our plans.</p>
+  <h3>What time should I arrive at the ceremony?</h3>
+  <p>Please plan to arrive 15 minutes early to allow time for seating before the ceremony begins.</p>
+  <h3>Is there parking for the ceremony or reception?</h3>
+  <p>Yes, parking will be available at the venue.</p>
+  <h3>Can I bring a plus one?</h3>
+  <p>Due to limited space, we kindly ask that our celebration remain limited to those who have received an invitation. Thank you so much for your understanding.</p>
+  <h3>Are children welcome?</h3>
+  <p>We love your children dearly, many of them are truly our little friends.</p>
+  <p>They are more than welcome to join us on our special day. We kindly ask that parents and guardians keep children close and supervised throughout the celebration to ensure everyone’s safety and to help preserve the beauty of the moment, especially during the ceremony, reception and photos.</p>
+  <h3>Do you have a wedding Registry?</h3>
+  <p>Yes, we do! <a href="https://www.myregistry.com/giftlist/jameswedsnelly">myregistry.com/giftlist/jameswedsnelly</a></p>
+</section></main>
+<footer>For all the days along the way</footer>
+<script>
+document.querySelectorAll('.drawer nav a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.drawer').classList.remove('open')})});
+</script>
+</body>
+</html>
